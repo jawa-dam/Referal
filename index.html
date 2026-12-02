@@ -85,8 +85,28 @@
     }
     .nav-link:hover { color: var(--text-bright); }
 
+    /* Hero image */
+    .hero-img-wrap {
+      text-align: center; padding: clamp(40px,6vw,72px) 0 0;
+      perspective: 900px;
+    }
+    .hero-img {
+      max-width: min(520px, 85%); height: auto; border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(56,189,248,0.15), 0 0 0 1px rgba(255,255,255,0.06);
+      animation-duration: 1s; animation-fill-mode: both;
+      animation-timing-function: cubic-bezier(.22,1,.36,1);
+    }
+    @keyframes fx-fade-up { from { opacity:0; transform:translateY(60px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fx-fade-scale { from { opacity:0; transform:scale(.7); } to { opacity:1; transform:scale(1); } }
+    @keyframes fx-slide-left { from { opacity:0; transform:translateX(-120px); } to { opacity:1; transform:translateX(0); } }
+    @keyframes fx-slide-right { from { opacity:0; transform:translateX(120px); } to { opacity:1; transform:translateX(0); } }
+    @keyframes fx-flip { from { opacity:0; transform:rotateY(90deg); } to { opacity:1; transform:rotateY(0); } }
+    @keyframes fx-zoom-rotate { from { opacity:0; transform:scale(.4) rotate(-12deg); } to { opacity:1; transform:scale(1) rotate(0); } }
+    @keyframes fx-drop { from { opacity:0; transform:translateY(-100px) scale(.9); } to { opacity:1; transform:translateY(0) scale(1); } }
+    @keyframes fx-blur-in { from { opacity:0; filter:blur(20px); transform:scale(1.1); } to { opacity:1; filter:blur(0); transform:scale(1); } }
+
     /* Hero */
-    .hero { padding: clamp(80px,12vw,140px) 0 60px; text-align: center; }
+    .hero { padding: clamp(48px,8vw,80px) 0 60px; text-align: center; }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 8px 18px; border-radius: 999px;
@@ -372,6 +392,11 @@
     </header>
 
     <main>
+      <!-- Hero image -->
+      <div class="wrap hero-img-wrap">
+        <img class="hero-img" src="https://assets.zyrosite.com/YZ9jg46Bljs5wOZR/yalltoo-referal-dE0oMaD3vjkqh4Ba.png" alt="Y'all Too Affiliate Network" width="520" height="520" loading="eager">
+      </div>
+
       <!-- Hero -->
       <section class="wrap hero">
         <div class="badge"><span class="badge-dot"></span> NOW ACCEPTING AFFILIATES</div>
@@ -552,6 +577,11 @@
   </div>
 
   <script>
+    // Random hero image effect on each load
+    const effects = ['fx-fade-up','fx-fade-scale','fx-slide-left','fx-slide-right','fx-flip','fx-zoom-rotate','fx-drop','fx-blur-in'];
+    const heroImg = document.querySelector('.hero-img');
+    if (heroImg) heroImg.style.animationName = effects[Math.floor(Math.random() * effects.length)];
+
     // Scroll reveal
     const obs = new IntersectionObserver((entries) => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
