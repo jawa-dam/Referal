@@ -3,61 +3,576 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7fbff">
-  <meta name="description" content="Join the Y'all Too affiliate network. Share books and GEI learning resources and earn 50% commission on eligible referred sales.">
-  <title>Become a Y'all Too Affiliate — Earn 50%</title>
+  <meta name="theme-color" content="#070b18">
+  <meta name="description" content="Join the Y'all Too affiliate network. Share books and GEI learning resources, earn 50% commission on every eligible sale. Unlimited earning potential.">
+  <meta property="og:title" content="Y'all Too Affiliate Network — Earn 50% Commission">
+  <meta property="og:description" content="Share knowledge. Earn unlimited commissions. Join the Y'all Too affiliate program and earn 50% on every eligible referred sale.">
+  <meta property="og:type" content="website">
+  <title>Y'all Too Affiliate Network — Unlimited Earning Potential</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:light;--ink:#10243b;--muted:#52677d;--blue:#1769d2;--cyan:#20bce5;--line:#dce8f2;--paper:#fff;--wash:#f3f9fd}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#eef8ff 0,#fff 440px);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.65}
-    a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:900;letter-spacing:-.04em;font-size:1.25rem;text-decoration:none}.brand span{color:var(--blue)}.back{font-weight:700;text-decoration:none;color:var(--muted);font-size:.92rem}
-    .hero{padding:clamp(48px,8vw,92px) 0 52px;text-align:center}.eyebrow{display:inline-flex;padding:7px 13px;border:1px solid #b9e6f5;border-radius:999px;background:#e6f8ff;color:#075985;font-size:.76rem;font-weight:800;letter-spacing:.13em}.hero h1{max-width:850px;margin:20px auto 14px;font-size:clamp(2.35rem,6.4vw,4.6rem);line-height:1.06;letter-spacing:-.055em}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{max-width:700px;margin:0 auto;color:var(--muted);font-size:clamp(1.03rem,2vw,1.2rem)}
-    .offer{width:min(760px,100%);margin:32px auto 0;padding:clamp(22px,4vw,34px);border:1px solid #cde5f5;border-radius:24px;background:rgba(255,255,255,.92);box-shadow:0 18px 50px rgba(20,74,120,.1)}.commission{font-size:clamp(3.5rem,10vw,6rem);font-weight:900;line-height:1;letter-spacing:-.07em;color:var(--blue)}.commission-label{margin:8px 0 18px;font-weight:800;font-size:1.05rem}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 25px;border-radius:999px;background:linear-gradient(100deg,#1769d2,#16a9d4);color:white;text-decoration:none;font-weight:900;letter-spacing:.025em;box-shadow:0 10px 24px rgba(23,105,210,.22);transition:transform .18s ease,filter .18s ease}.cta:hover{transform:translateY(-2px);filter:brightness(1.05)}.fine{font-size:.82rem;color:var(--muted);margin:13px 0 0}
-    .section{padding:36px 0}.section h2{text-align:center;font-size:clamp(1.6rem,4vw,2.25rem);letter-spacing:-.04em;margin:0 0 22px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--paper)}.num{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#e6f5ff;color:var(--blue);font-weight:900}.step h3{margin:13px 0 6px;font-size:1.08rem}.step p{margin:0;color:var(--muted);font-size:.94rem}
-    .details{margin:12px 0 48px;padding:clamp(22px,4vw,34px);border-radius:22px;background:var(--wash);border:1px solid var(--line)}.details h2{text-align:left;margin-bottom:12px}.details ul{padding-left:21px;margin:10px 0;color:var(--muted)}.details li{padding:4px 0}.disclosure{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.bottom{text-align:center;padding:0 0 42px;color:var(--muted);font-size:.86rem}.bottom a{font-weight:700;color:var(--blue)}
-    @media(max-width:700px){.steps{grid-template-columns:1fr}.top{padding:16px 0}.back{font-size:.82rem}.hero{padding-top:48px}.offer{border-radius:18px}.cta{width:100%}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+    :root {
+      --bg-deep: #060a16;
+      --bg-card: rgba(255,255,255,0.04);
+      --bg-card-hover: rgba(255,255,255,0.07);
+      --border: rgba(255,255,255,0.08);
+      --border-glow: rgba(56,189,248,0.25);
+      --text: #e2e8f0;
+      --text-muted: #8494a7;
+      --text-bright: #ffffff;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --accent-gold: #fbbf24;
+      --gradient-1: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+      --gradient-2: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+      --gradient-hero: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56,189,248,0.15) 0%, transparent 60%),
+                        radial-gradient(ellipse 60% 40% at 80% 50%, rgba(129,140,248,0.08) 0%, transparent 50%),
+                        radial-gradient(ellipse 60% 40% at 20% 60%, rgba(192,132,252,0.06) 0%, transparent 50%);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      background: var(--bg-deep);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Animated background */
+    .bg-glow {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background: var(--gradient-hero);
+      animation: bgPulse 8s ease-in-out infinite alternate;
+    }
+    @keyframes bgPulse {
+      0% { opacity: .6; }
+      100% { opacity: 1; }
+    }
+
+    /* Floating orbs */
+    .orb {
+      position: fixed; border-radius: 50%; pointer-events: none; z-index: 0;
+      filter: blur(80px); opacity: .35;
+      animation: orbFloat 12s ease-in-out infinite alternate;
+    }
+    .orb-1 { width: 500px; height: 500px; background: #38bdf8; top: -10%; left: -5%; animation-duration: 14s; }
+    .orb-2 { width: 400px; height: 400px; background: #818cf8; bottom: 10%; right: -8%; animation-duration: 10s; animation-delay: -4s; }
+    .orb-3 { width: 300px; height: 300px; background: #c084fc; top: 40%; left: 50%; animation-duration: 16s; animation-delay: -8s; opacity: .2; }
+    @keyframes orbFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(30px, -40px) scale(1.1); }
+    }
+
+    .page { position: relative; z-index: 1; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+
+    /* Nav */
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo { font-weight: 900; font-size: 1.3rem; letter-spacing: -.04em; }
+    .logo span { background: var(--gradient-1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--text-muted); font-size: .88rem; font-weight: 600;
+      transition: color .2s;
+    }
+    .nav-link:hover { color: var(--text-bright); }
+
+    /* Hero */
+    .hero { padding: clamp(80px,12vw,140px) 0 60px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 18px; border-radius: 999px;
+      background: rgba(56,189,248,0.1); border: 1px solid rgba(56,189,248,0.2);
+      color: var(--accent); font-size: .78rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      animation: badgeGlow 3s ease-in-out infinite alternate;
+    }
+    .badge-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+    @keyframes badgeGlow { 0% { box-shadow: 0 0 20px rgba(56,189,248,0); } 100% { box-shadow: 0 0 30px rgba(56,189,248,0.15); } }
+
+    .hero h1 {
+      max-width: 900px; margin: 28px auto 20px;
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      font-weight: 900; line-height: 1.04;
+      letter-spacing: -.06em; color: var(--text-bright);
+    }
+    .hero h1 .gradient-text {
+      background: var(--gradient-1);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      max-width: 640px; margin: 0 auto 44px;
+      color: var(--text-muted); font-size: clamp(1.05rem, 2vw, 1.22rem);
+      line-height: 1.7;
+    }
+
+    /* Commission showcase */
+    .showcase {
+      max-width: 680px; margin: 0 auto;
+      padding: clamp(32px,5vw,48px); border-radius: 28px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 0 80px rgba(56,189,248,0.08), inset 0 1px 0 rgba(255,255,255,0.05);
+      position: relative; overflow: hidden;
+    }
+    .showcase::before {
+      content: ''; position: absolute; inset: -1px; border-radius: 28px; padding: 1px;
+      background: linear-gradient(135deg, rgba(56,189,248,0.3), transparent 40%, transparent 60%, rgba(129,140,248,0.3));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
+    }
+    .commission-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(4.5rem, 14vw, 8rem);
+      font-weight: 700; line-height: 1;
+      background: var(--gradient-1);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -.06em;
+    }
+    .commission-label {
+      font-weight: 800; font-size: 1.1rem; letter-spacing: .02em;
+      color: var(--text-muted); margin: 8px 0 28px;
+    }
+    .cta-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 60px; padding: 16px 36px; border-radius: 999px;
+      background: var(--gradient-1); color: #fff;
+      font-weight: 800; font-size: 1.05rem; letter-spacing: .02em;
+      box-shadow: 0 8px 32px rgba(56,189,248,0.3), 0 0 0 1px rgba(255,255,255,0.1) inset;
+      transition: transform .2s, box-shadow .2s;
+      border: none; cursor: pointer;
+    }
+    .cta-primary:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 12px 44px rgba(56,189,248,0.4), 0 0 0 1px rgba(255,255,255,0.15) inset;
+    }
+    .cta-arrow { font-size: 1.3rem; transition: transform .2s; }
+    .cta-primary:hover .cta-arrow { transform: translateX(3px); }
+    .showcase-fine { font-size: .84rem; color: var(--text-muted); margin-top: 16px; }
+
+    /* Stats ribbon */
+    .stats {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      margin: 60px 0; border-radius: 20px; overflow: hidden;
+      background: var(--border);
+    }
+    .stat {
+      padding: clamp(24px,4vw,40px); text-align: center;
+      background: rgba(10,15,30,0.9);
+    }
+    .stat-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700; color: var(--text-bright);
+      letter-spacing: -.04em;
+    }
+    .stat-num .highlight { color: var(--accent); }
+    .stat-label { font-size: .86rem; color: var(--text-muted); margin-top: 4px; font-weight: 500; }
+
+    /* Section headers */
+    .section { padding: clamp(60px,8vw,100px) 0; }
+    .section-header { text-align: center; margin-bottom: 48px; }
+    .section-header h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900;
+      letter-spacing: -.05em; color: var(--text-bright);
+    }
+    .section-header p { max-width: 560px; margin: 12px auto 0; color: var(--text-muted); font-size: 1.05rem; }
+
+    /* How it works */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .step-card {
+      padding: 32px; border-radius: 20px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      transition: background .3s, border-color .3s, transform .3s;
+      position: relative;
+    }
+    .step-card:hover { background: var(--bg-card-hover); border-color: var(--border-glow); transform: translateY(-4px); }
+    .step-num {
+      display: grid; place-items: center;
+      width: 44px; height: 44px; border-radius: 14px;
+      background: rgba(56,189,248,0.1); border: 1px solid rgba(56,189,248,0.2);
+      color: var(--accent); font-weight: 900; font-size: 1.1rem;
+    }
+    .step-card h3 { margin: 18px 0 8px; font-size: 1.15rem; font-weight: 800; color: var(--text-bright); }
+    .step-card p { color: var(--text-muted); font-size: .94rem; line-height: 1.65; }
+    .step-connector {
+      display: none; position: absolute; top: 50%; right: -20px;
+      color: var(--accent); font-size: 1.2rem; opacity: .4;
+    }
+
+    /* Why join */
+    .reasons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .reason-card {
+      padding: 32px; border-radius: 20px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      transition: background .3s, border-color .3s;
+    }
+    .reason-card:hover { background: var(--bg-card-hover); border-color: var(--border-glow); }
+    .reason-icon {
+      width: 48px; height: 48px; border-radius: 14px;
+      display: grid; place-items: center; font-size: 1.4rem;
+      background: rgba(56,189,248,0.1); border: 1px solid rgba(56,189,248,0.15);
+    }
+    .reason-card h3 { margin: 16px 0 8px; font-size: 1.1rem; font-weight: 800; color: var(--text-bright); }
+    .reason-card p { color: var(--text-muted); font-size: .92rem; line-height: 1.65; }
+
+    /* Earnings potential */
+    .earnings {
+      padding: clamp(40px,6vw,56px); border-radius: 28px;
+      background: linear-gradient(135deg, rgba(56,189,248,0.06), rgba(129,140,248,0.06));
+      border: 1px solid rgba(56,189,248,0.12);
+      text-align: center; margin-bottom: 20px;
+    }
+    .earnings h2 {
+      font-size: clamp(1.6rem, 3.5vw, 2.2rem); font-weight: 900;
+      letter-spacing: -.04em; color: var(--text-bright); margin-bottom: 12px;
+    }
+    .earnings > p { color: var(--text-muted); max-width: 580px; margin: 0 auto 36px; font-size: .98rem; }
+    .earn-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .earn-card {
+      padding: 28px 20px; border-radius: 18px;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+    }
+    .earn-card-label { font-size: .82rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+    .earn-card-value {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700;
+      color: var(--accent); margin: 8px 0 4px; letter-spacing: -.03em;
+    }
+    .earn-card-desc { font-size: .82rem; color: var(--text-muted); }
+
+    /* Unlimited banner */
+    .unlimited-banner {
+      text-align: center; padding: 48px 0 0;
+    }
+    .unlimited-text {
+      font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800;
+      color: var(--text-bright); letter-spacing: -.03em;
+    }
+    .unlimited-text .gold {
+      background: var(--gradient-2);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* FAQ */
+    .faq-list { max-width: 740px; margin: 0 auto; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-q {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      width: 100%; padding: 22px 0; border: none; background: none;
+      color: var(--text-bright); font-size: 1.05rem; font-weight: 700;
+      font-family: inherit; cursor: pointer; text-align: left;
+    }
+    .faq-q:hover { color: var(--accent); }
+    .faq-icon {
+      flex-shrink: 0; width: 28px; height: 28px; border-radius: 8px;
+      display: grid; place-items: center;
+      background: rgba(56,189,248,0.1); color: var(--accent);
+      font-size: .9rem; transition: transform .3s;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+      color: var(--text-muted); font-size: .94rem; line-height: 1.7;
+    }
+    .faq-item.open .faq-a { max-height: 300px; padding-bottom: 22px; }
+
+    /* CTA final */
+    .final-cta {
+      text-align: center; padding: clamp(60px,10vw,100px) 0;
+    }
+    .final-cta h2 {
+      font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900;
+      letter-spacing: -.05em; color: var(--text-bright); margin-bottom: 16px;
+    }
+    .final-cta p { color: var(--text-muted); max-width: 500px; margin: 0 auto 32px; font-size: 1.05rem; }
+
+    /* Program details */
+    .details-section {
+      padding: clamp(32px,5vw,48px); border-radius: 24px;
+      background: rgba(255,255,255,0.02); border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .details-section h2 {
+      font-size: 1.3rem; font-weight: 800; color: var(--text-bright);
+      margin-bottom: 20px; letter-spacing: -.03em;
+    }
+    .details-section ul { padding-left: 20px; }
+    .details-section li { padding: 6px 0; color: var(--text-muted); font-size: .92rem; line-height: 1.65; }
+    .details-section li strong { color: var(--text); }
+    .disclosure {
+      font-size: .82rem; color: var(--text-muted); border-top: 1px solid var(--border);
+      padding-top: 18px; margin-top: 20px; line-height: 1.65;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center; padding: 40px 0;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted); font-size: .86rem;
+    }
+    .footer a { color: var(--accent); font-weight: 600; }
+    .footer a:hover { text-decoration: underline; }
+
+    /* Scroll animations */
+    .reveal {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .steps, .reasons, .earn-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+      .hero { padding: 60px 0 40px; }
+      .cta-primary { width: 100%; }
+      .nav { padding: 16px 0; }
+      .orb { opacity: .2; }
+    }
+    @media (min-width: 769px) {
+      .step-connector { display: block; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .cta-primary, .step-card, .reason-card { transition: none; }
+      .orb, .bg-glow, .badge { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
   </style>
 </head>
 <body>
-  <header class="wrap top">
-    <a class="brand" href="yalltoo.com" aria-label="Y'all Too home">Y'ALL <span>TOO</span></a>
-    <a class="back" href="yalltoo.com">← Back to Y'all Too</a>
-  </header>
-  <main>
-    <section class="wrap hero">
-      <span class="eyebrow">THE Y'ALL TOO AFFILIATE NETWORK</span>
-      <h1>Share the knowledge.<br><em>Earn 50%.</em></h1>
-      <p>Believe in independent research, bold questions, and learning that makes people think? Help more readers discover Y'all Too books and GEI learning resources. When an eligible customer buys through your approved affiliate link, you earn a commission.</p>
-      <div class="offer">
-        <div class="commission">50%</div>
-        <div class="commission-label">Commission on eligible referred sales</div>
-        <a class="cta" href="https://payhip.com/auth/register/af6affa00027ddd" target="_blank" rel="noopener noreferrer">BECOME A Y'ALL TOO AFFILIATE ↗</a>
-        <p class="fine">Free to apply. Applications and product access are managed through Payhip.</p>
-      </div>
-    </section>
-    <section class="wrap section" aria-labelledby="how-title">
-      <h2 id="how-title">Three steps. Real referrals.</h2>
-      <div class="steps">
-        <article class="step"><span class="num">1</span><h3>Apply to join</h3><p>Create your affiliate account through our official Payhip registration link. We review applications and approve eligible partners.</p></article>
-        <article class="step"><span class="num">2</span><h3>Get your links</h3><p>After approval, use your Payhip affiliate dashboard to access the product links assigned to you. Share them with your audience.</p></article>
-        <article class="step"><span class="num">3</span><h3>Earn commission</h3><p>When a qualifying purchase is attributed to your link, the applicable commission is recorded in Payhip's affiliate reporting.</p></article>
-      </div>
-    </section>
-    <section class="wrap details" aria-labelledby="details-title">
-      <h2 id="details-title">Important program details</h2>
-      <ul>
-        <li><strong>Commission:</strong> 50% on eligible products assigned to your affiliate account. The applicable rate is set in the seller's Payhip dashboard.</li>
-        <li><strong>Attribution:</strong> Payhip documents a 30-day referral cookie and last-touch attribution for affiliate sales.</li>
-        <li><strong>Approval:</strong> Applying does not automatically approve an account or grant access to every product. Y'all Too must approve the application and assign eligible products.</li>
-        <li><strong>Reporting and payment:</strong> Payhip provides monthly affiliate sales reports, but does not send affiliate payouts for the seller. Y'all Too handles commission payments directly after reviewing the report.</li>
-        <li><strong>Promotion:</strong> Share honestly. Clearly disclose that you may earn a commission when people purchase through your affiliate links. Never make misleading claims or spam communities.</li>
-      </ul>
-      <p class="disclosure">Y'all Too is an independent seller and is not Payhip. Affiliate participation is subject to approval, product eligibility, applicable program terms, and verification of qualifying sales. Refunds, cancellations, chargebacks, or suspected abuse may affect commission eligibility. By applying, you will create an account with Payhip and are also subject to Payhip's terms and privacy policy.</p>
-    </section>
-  </main>
-  <footer class="wrap bottom">Questions? <a href="mailto:Contact@yalltoo.com">Contact@yalltoo.com</a> · <a href="yalltoo.com">Y'all Too</a></footer>
+  <!-- Ambient background effects -->
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <div class="page">
+    <!-- Navigation -->
+    <header class="wrap nav">
+      <a class="logo" href="https://yalltoo.com" aria-label="Y'all Too home">Y'ALL <span>TOO</span></a>
+      <a class="nav-link" href="https://yalltoo.com">&#8592; Back to Y'all Too</a>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="wrap hero">
+        <div class="badge"><span class="badge-dot"></span> NOW ACCEPTING AFFILIATES</div>
+        <h1>Share knowledge.<br><span class="gradient-text">Earn without limits.</span></h1>
+        <p class="hero-sub">Join the Y'all Too affiliate network. Recommend books and GEI learning resources to your audience and earn <strong style="color:#fff">50% commission</strong> on every eligible referred sale. No cap. No ceiling.</p>
+
+        <div class="showcase reveal">
+          <div class="commission-num">50%</div>
+          <div class="commission-label">Commission on every eligible sale</div>
+          <a class="cta-primary" href="https://payhip.com/auth/register/af6affa00027ddd" target="_blank" rel="noopener noreferrer">
+            Become an Affiliate <span class="cta-arrow">&#8594;</span>
+          </a>
+          <p class="showcase-fine">Free to apply &middot; Managed through Payhip</p>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="wrap reveal">
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num"><span class="highlight">50%</span></div>
+            <div class="stat-label">Commission rate</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">30 days</div>
+            <div class="stat-label">Cookie attribution window</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">$<span class="highlight">0</span></div>
+            <div class="stat-label">Cost to join</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="wrap section reveal" aria-labelledby="how-title">
+        <div class="section-header">
+          <h2 id="how-title">Three steps to earning</h2>
+          <p>Getting started is simple. Apply, share, and earn.</p>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-num">1</span>
+            <span class="step-connector">&#8594;</span>
+            <h3>Apply to join</h3>
+            <p>Create your affiliate account through our official Payhip registration. We review and approve eligible partners.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">2</span>
+            <span class="step-connector">&#8594;</span>
+            <h3>Share your links</h3>
+            <p>Once approved, access your unique affiliate links from your Payhip dashboard. Share them with your audience across any channel.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">3</span>
+            <h3>Earn commission</h3>
+            <p>When a qualifying purchase is attributed to your link, you earn 50% commission. Tracked and reported through Payhip.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Why join -->
+      <section class="wrap section reveal" aria-labelledby="why-title">
+        <div class="section-header">
+          <h2 id="why-title">Why partners choose Y'all Too</h2>
+          <p>Built for people who believe in sharing knowledge that matters.</p>
+        </div>
+        <div class="reasons">
+          <article class="reason-card">
+            <div class="reason-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M3 20h2V10H3v10Zm6 0h2V4H9v16Zm6 0h2v-8h-2v8Zm6 0h2V8h-2v12Z" fill="currentColor"/></svg></div>
+            <h3>Industry-leading commission</h3>
+            <p>50% is not a promotional rate. It is the standard. We believe the people who help spread this work deserve to be rewarded generously.</p>
+          </article>
+          <article class="reason-card">
+            <div class="reason-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm0-14a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" fill="currentColor"/></svg></div>
+            <h3>Content that converts</h3>
+            <p>Y'all Too publishes bold, independent research and learning resources on GEI topics that spark genuine curiosity and conversation.</p>
+          </article>
+          <article class="reason-card">
+            <div class="reason-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M11 2v7.59L7.41 6 6 7.41 12 13.41l6-6L16.59 6 13 9.59V2h-2ZM5 16v4h14v-4H5Zm12 2H7v-1h10v1Z" fill="currentColor"/></svg></div>
+            <h3>No earning caps</h3>
+            <p>There is no ceiling on what you can earn. The more readers you bring, the more you make. Your growth is your own.</p>
+          </article>
+          <article class="reason-card">
+            <div class="reason-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Zm0 2.18 7 3.12v4.7c0 4.67-3.13 9.06-7 10.2-3.87-1.14-7-5.53-7-10.2V6.3l7-3.12Zm-1 5.82v2H9v2h2v2h2v-2h2v-2h-2V9h-2Z" fill="currentColor"/></svg></div>
+            <h3>Simple tools and tracking</h3>
+            <p>Payhip handles link generation, attribution tracking, and sales reporting. You focus on sharing; the system handles the rest.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Earnings potential -->
+      <section class="wrap section reveal">
+        <div class="earnings">
+          <h2>See the potential</h2>
+          <p>With a 50% commission rate and no cap, your earnings scale with your reach.</p>
+          <div class="earn-grid">
+            <div class="earn-card">
+              <div class="earn-card-label">10 sales / month</div>
+              <div class="earn-card-value">$150+</div>
+              <div class="earn-card-desc">Side income from casual sharing</div>
+            </div>
+            <div class="earn-card">
+              <div class="earn-card-label">50 sales / month</div>
+              <div class="earn-card-value">$750+</div>
+              <div class="earn-card-desc">Growing audience engagement</div>
+            </div>
+            <div class="earn-card">
+              <div class="earn-card-label">200+ sales / month</div>
+              <div class="earn-card-value">$3,000+</div>
+              <div class="earn-card-desc">Serious affiliate revenue</div>
+            </div>
+          </div>
+          <div class="unlimited-banner">
+            <p class="unlimited-text">The only limit is <span class="gold">your reach</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="wrap section reveal" aria-labelledby="faq-title">
+        <div class="section-header">
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How much does it cost to join?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Nothing. Applying is completely free. You will create an account with Payhip as part of the process, which is also free.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">What products can I promote?<span class="faq-icon">+</span></button>
+            <div class="faq-a">After approval, Y'all Too assigns eligible products to your affiliate account. These include books and GEI learning resources published through the Y'all Too catalog.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How are commissions tracked?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Payhip uses a 30-day referral cookie with last-touch attribution. When someone clicks your link and purchases within 30 days, the sale is attributed to you.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">When and how do I get paid?<span class="faq-icon">+</span></button>
+            <div class="faq-a">Payhip provides monthly affiliate sales reports. Y'all Too reviews these reports and handles commission payments directly to approved affiliates.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Is everyone automatically approved?<span class="faq-icon">+</span></button>
+            <div class="faq-a">No. Submitting an application does not guarantee approval or access to every product. Y'all Too reviews each application and assigns eligible products at its discretion.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="wrap final-cta reveal">
+        <h2>Ready to start earning?</h2>
+        <p>Join the Y'all Too affiliate network today. Share resources that matter and earn 50% on every eligible sale.</p>
+        <a class="cta-primary" href="https://payhip.com/auth/register/af6affa00027ddd" target="_blank" rel="noopener noreferrer">
+          Become an Affiliate <span class="cta-arrow">&#8594;</span>
+        </a>
+      </section>
+
+      <!-- Program details -->
+      <section class="wrap section">
+        <div class="details-section reveal">
+          <h2>Program details</h2>
+          <ul>
+            <li><strong>Commission:</strong> 50% on eligible products assigned to your affiliate account. The applicable rate is set in the seller's Payhip dashboard.</li>
+            <li><strong>Attribution:</strong> Payhip documents a 30-day referral cookie and last-touch attribution for affiliate sales.</li>
+            <li><strong>Approval:</strong> Applying does not automatically approve an account or grant access to every product. Y'all Too must approve the application and assign eligible products.</li>
+            <li><strong>Reporting and payment:</strong> Payhip provides monthly affiliate sales reports, but does not send affiliate payouts for the seller. Y'all Too handles commission payments directly after reviewing the report.</li>
+            <li><strong>Promotion:</strong> Share honestly. Clearly disclose that you may earn a commission when people purchase through your affiliate links. Never make misleading claims or spam communities.</li>
+          </ul>
+          <p class="disclosure">Y'all Too is an independent seller and is not Payhip. Affiliate participation is subject to approval, product eligibility, applicable program terms, and verification of qualifying sales. Refunds, cancellations, chargebacks, or suspected abuse may affect commission eligibility. By applying, you will create an account with Payhip and are also subject to Payhip's terms and privacy policy.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="wrap footer">
+      <p>Questions? <a href="mailto:Contact@yalltoo.com">Contact@yalltoo.com</a> &middot; <a href="https://yalltoo.com">yalltoo.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Scroll reveal
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>
 </body>
 </html>
